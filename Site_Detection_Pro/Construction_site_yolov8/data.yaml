@@ -1,0 +1,19 @@
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: bulldozer
+  1: compactor
+  2: concrete mixer
+  3: crane
+  4: dump truck
+  5: excavator
+  6: helmet
+  7: loader
+  8: pile driving
+  9: pump truck
+  10: scaffold
+  11: tower crane
+  12: vest
+  13: worker
